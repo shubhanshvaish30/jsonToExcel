@@ -1,0 +1,63 @@
+{
+  "1571102_AnnotationsAndMeasurements_2DViewmode_CircleAnnotation": [
+    {
+      "Step1": {
+        "Description": "Step 1: Draw Circle Annotation on the Image and Verify",
+        "ExpectedText": "Draw Circle Annotation on the Image and Verify",
+        "ActualText": "Cardiac 10 PhasesLaunched. Pre-conditions Completed. Circle Annotation is Drawn on the Image with the following units: Area, Average, Min and Max. Live Finding has been captured in FD",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step2": {
+        "Description": "Step 2: Perfom Edit Operation on the Circle Annotation and Verify",
+        "ExpectedText": "Perfom Edit Operation on the Circle Annotation and Verify",
+        "ActualText": "The selected annotation is edited and the same is updated in the live Findings in the FD.",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step3": {
+        "Description": "Step 3: Perform PAN Operation on the Circle Annotation and Verify",
+        "ExpectedText": "Perform PAN Operation on the Circle Annotation and Verify",
+        "ActualText": "The selected annotation is moved and the same is updated in the live Findings in the FD.",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step4": {
+        "Description": "Step 4: Verify the Annotation Hints Shown on the Image",
+        "ExpectedText": "Verify the Annotation Hints Shown on the Image",
+        "ActualText": "The location of annotations is Visible on the Scroll bar. Clicking on the annotation hints displays the selected finding in the AV Viewer.",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step5": {
+        "Description": "Step 5: From Finding Dashboard, Select a Measurement Finding and Activate the Finding",
+        "ExpectedText": "From Finding Dashboard, Select a Measurement Finding and Activate the Finding",
+        "ActualText": "System displays the selected finding in the AV Viewer.",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step6": {
+        "Description": "Step 6: Perform Show/Hide Measurements on the Image and Verify",
+        "ExpectedText": "Perform Show/Hide Measurements on the Image and Verify",
+        "ActualText": "System hides/unhides the measurements on the image.",
+        "Status": "Passed"
+      }
+    },
+    {
+      "Step7": {
+        "Description": "Step 7: Perform Delete Operation on the Selected Finding and Verify",
+        "ExpectedText": "Perform Delete Operation on the Selected Finding and Verify",
+        "ActualText": "Selected Finding is removed from the image and from FD.",
+        "Status": "Passed"
+      }
+    }
+  ],
+  "StartTime": "21-08-2025 04:24:25",
+  "EndTime": "21-08-2025 04:29:34",
+  "OverallStatus": "Passed"
+}
